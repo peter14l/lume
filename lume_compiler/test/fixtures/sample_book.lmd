@@ -1,0 +1,121 @@
+---
+title: "The Quiet Geography"
+author: "Elara Voss"
+language: en
+version: 1.0
+cover: ./assets/cover.webp
+font_body: Lora
+font_heading: Playfair Display
+custom_scenes:
+  - id: cathedral
+    label: "Cathedral"
+    bg_gradient:
+      type: radial
+      origin: ["50%", "80%"]
+      stops:
+        - color: "#0a0810"
+          position: "0%"
+        - color: "#050408"
+          position: "100%"
+    overlay_gradient:
+      color: "#1a1430"
+      opacity: 0.25
+    particle:
+      type: dust
+      color: "#c8b8ff"
+      bloom_color: "#a090e8"
+      density: 40
+      size_range: [1, 3]
+      speed_range: [0.1, 0.4]
+      direction: up
+      drift: random
+    accent_color: "#b8a8ff"
+    glow_color: "rgba(184, 168, 255, 0.35)"
+    text_color: "#ede8f8"
+    muted_text_color: "rgba(237, 232, 248, 0.68)"
+    ambient_motion:
+      type: sine
+      amplitude: 1.5
+      period: 10000
+    vignette_color: "rgba(10, 8, 16, 0.65)"
+---chapter---
+
+@chapter
+id: ch_01
+title: "The Forest Remembers"
+scene: forest
+mood: contemplative
+transition_in: fade
+transition_out: dissolve
+
+# The Forest Remembers
+
+She had not spoken in [three years]{.glow}. Not since the fire.
+
+Every tree held a version of silence she had not yet learned to read. The canopy above was a cathedral ceiling — not built but *grown*, and therefore more honest.
+
+@beat pause 800ms
+
+The ground shifted. Not an earthquake. Something older.
+
+@fx rumble intensity:light duration:2s
+
+She steadied herself against the bark of an oak that had stood here before her grandmother's grandmother drew breath. The rumble faded, but the memory of it remained in her *knuckles*, in the hollow of her throat.
+
+@divider ripple
+
+There were stories in the roots. She was only just learning to listen.
+
+---chapter---
+
+@chapter
+id: ch_02
+title: "The Tide"
+scene: ocean
+mood: vast
+transition_in: wave_wash
+transition_out: fade
+ambient_audio: ocean_ambient.ogg
+ambient_volume: 0.4
+
+# The Tide
+
+The horizon was a [lie]{.whisper}. She knew this now. The straight line where sky met water was only the limit of her seeing, not the limit of being.
+
+@beat breathe
+
+Three hundred days at sea had taught her the difference between loneliness and solitude. Loneliness was a hunger. Solitude was a [feast]{.glow .echo}.
+
+@fx wind direction:left intensity:0.3
+
+The sails above her snapped and filled, snapped and filled, like the breathing of some great lung. The boat — her only home — was alive in ways that houses never could be.
+
+@divider wave
+
+She wrote in her log: *"Today I understood that the ocean does not care if I live or die. This is not cruelty. This is freedom."*
+
+---chapter---
+
+@chapter
+id: ch_03
+title: "The Last Ember"
+scene: fire
+mood: smoldering
+transition_in: ember_scatter
+transition_out: dissolve
+
+# The Last Ember
+
+The fire had taken everything but [this]{.heavy}: a single photograph, its edges curled and blackened, the faces within it still smiling at a camera that no longer existed.
+
+@beat pause 1200ms
+
+She held it carefully, as if the memory itself might crumble to ash. The heat had been so intense that the glass of the frame had fused to the image, creating ripples where her mother's face should have been. A face [transformed]{.glow} by trauma into something almost beautiful.
+
+@fx vignette intensity:0.7 color:#140301
+
+The room around her was dark now. The fire was out. But something still [burned]{.glow} in her chest — not the bright flame of vengeance, but the steady coal of survival.
+
+@divider ember
+
+She would build again. Not because the world demanded it, but because she did.
